@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Raghad Dental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Raghad<span>Dental</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservation.html">Booking</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+    <h1>Contact Us</h1>
+    <p>Have a question? Send us a message.</p>
+</section>
+
+<section class="section contact-layout">
+
+    <div class="contact-details">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>Let's Talk About Your Smile</h2>
+        <p>Our clinic is here to help you with your dental care questions.</p>
+
+        <div class="contact-item">
+            <span>✉</span>
+            <div>
+                <h3>Email</h3>
+                <p>Raghadibrahim@icloud.com</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>⌖</span>
+            <div>
+                <h3>Location</h3>
+                <p>Cairo - Mivida - Next Lake District</p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <span>◷</span>
+            <div>
+                <h3>Working Hours</h3>
+                <p>Sunday - Tuesday</p>
+                <p>10:00 AM - 5:00 PM</p>
+            </div>
+        </div>
+    </div>
+
+    <form id="contactForm" class="booking-form">
+
+        <label for="contactName">Your Name</label>
+        <input type="text" id="contactName" placeholder="Enter your name" required>
+
+        <label for="contactEmail">Your Email</label>
+        <input type="email" id="contactEmail" placeholder="Enter your email" required>
+
+        <label for="contactSubject">Subject</label>
+        <input type="text" id="contactSubject" placeholder="Message subject" required>
+
+        <label for="contactText">Your Message</label>
+        <textarea id="contactText" rows="6" placeholder="Write your message..." required></textarea>
+
+        <button type="submit" class="btn form-button">Send Message</button>
+
+        <p id="contactMessage" class="form-message" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<footer>
+    <h3>Raghad Dental Clinic</h3>
+    <p>Creating confident smiles with care.</p>
+    <p class="copyright">© 2026 Raghad Dental Clinic. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

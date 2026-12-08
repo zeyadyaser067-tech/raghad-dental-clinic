@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Raghad Dental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">Raghad<span>Dental</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservation.html" class="active">Booking</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-hero">
+    <p class="eyebrow">LET'S GET STARTED</p>
+    <h1>Book Your Appointment</h1>
+    <p>Your journey to a healthier smile starts here.</p>
+</section>
+
+<section class="section booking-layout">
+
+    <div class="booking-info">
+        <p class="eyebrow">MAKE AN APPOINTMENT</p>
+        <h2>We Are Ready To Welcome You</h2>
+        <p>
+            Complete the form and choose your preferred service.
+            We look forward to seeing you.
+        </p>
+
+        <img
+            src="https://thumbs.dreamstime.com/b/modern-dental-clinic-friendly-dentist-explaining-rays-to-patient-picture-358366177.jpg"
+            alt="Dental clinic interior">
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+        <label for="patientName">Full Name</label>
+        <input type="text" id="patientName" placeholder="Enter your name" required>
+
+        <label for="patientEmail">Email Address</label>
+        <input type="email" id="patientEmail" placeholder="Enter your email" required>
+
+        <label for="patientPhone">Phone Number</label>
+        <input type="tel" id="patientPhone" placeholder="Enter your phone number" required>
+
+        <label for="service">Choose Service</label>
+        <select id="service" required>
+            <option value="">Select a service</option>
+            <option>Dental Cleaning</option>
+            <option>Teeth Whitening</option>
+            <option>Orthodontics</option>
+            <option>Dental Checkup</option>
+            <option>Cosmetic Dentistry</option>
+            <option>Dental Implants</option>
+        </select>
+
+        <label for="appointmentDate">Preferred Date</label>
+        <input type="date" id="appointmentDate" required>
+
+        <label for="notes">Additional Notes</label>
+        <textarea id="notes" rows="4" placeholder="Write your message (optional)"></textarea>
+
+        <button type="submit" class="btn form-button">Confirm Booking</button>
+
+        <p id="bookingMessage" class="form-message" aria-live="polite"></p>
+
+    </form>
+
+</section>
+
+<footer>
+    <h3>Raghad Dental Clinic</h3>
+    <p>Creating confident smiles with care.</p>
+    <p class="copyright">© 2026 Raghad Dental Clinic. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
